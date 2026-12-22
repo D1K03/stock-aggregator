@@ -110,7 +110,7 @@ scrape = [
 # than on a stable request and response shape.
 sentiment = [
     "onnxruntime>=1.20,<2",
-    "tokenizers>=0.21,<1",
+    "tokenizers>=0.21,<2",
 ]
 
 dev = [
